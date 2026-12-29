@@ -1,0 +1,12 @@
+[
+  {"id": 1, "question": "What is machine learning?", "answer": "Machine learning is a field of AI where systems learn patterns from data to make predictions or decisions."},
+  {"id": 2, "question": "What is deep learning?", "answer": "Deep learning is a type of machine learning that uses neural networks with multiple layers."},
+  {"id": 3, "question": "What is an API?", "answer": "An API is a set of rules that allows software applications to communicate with each other."},
+  {"id": 4, "question": "What is Python?", "answer": "Python is a high-level programming language known for readable syntax and a large ecosystem."},
+  {"id": 5, "question": "What is an embedding?", "answer": "An embedding is a numerical vector representation of data such as text. It helps systems compare semantic meaning."},
+  {"id": 6, "question": "What is an LLM?", "answer": "A large language model is an AI model trained on large amounts of text to understand and generate language."},
+  {"id": 7, "question": "What is RAG?", "answer": "Retrieval-augmented generation retrieves relevant external information and provides it to a language model as context for its answer."},
+  {"id": 8, "question": "What is cosine similarity?", "answer": "Cosine similarity measures the cosine of the angle between two vectors and is often used to compare embedding similarity."},
+  {"id": 9, "question": "What is a neural network?", "answer": "A neural network is a machine learning model made of connected computational units arranged in layers."},
+  {"id": 10, "question": "What is overfitting?", "answer": "Overfitting occurs when a model learns training data too closely and performs poorly on unseen data."}
+]
